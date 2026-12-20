@@ -1,0 +1,17 @@
+/*
+Theme Name: StudioKiss
+Theme URI: https://studiokiss.example.com
+Author: StudioKiss Digital Team
+Author URI: https://studiokiss.example.com
+Description: Адаптивная тема WordPress для фотостудии StudioKiss. Главная со слайдерами галереи и залов, до 3 услуг и формой заявки (сохранение в БД), плюс страницы «О нас», «Наши услуги» с фильтром и пагинацией, «Галерея работ», «Интерьерные студии», «Заказать мероприятие» и «Контакты». Работает на экранах от 375px до 1366px+.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: studiokiss
+Tags: photography, portfolio, custom-menu, featured-images, responsive-layout, full-width-template
+*/
+
+/* Основные стили подключены через assets/css/main.css в functions.php */

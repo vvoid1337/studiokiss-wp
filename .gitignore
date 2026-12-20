@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Local config & secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp & logs
+*.log
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
