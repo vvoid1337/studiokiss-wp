@@ -1,52 +1,26 @@
-# StudioKiss — тема WordPress
+# StudioKiss
 
-Адаптивная тема WordPress для фотостудии StudioKiss (версия `1.0.0`).
+Адаптивная тема WordPress (v1.0.0) для фотостудии StudioKiss. Делалась под WordPress 6.0+ и PHP 7.4+.
 
-## Требования
+## Установка
 
-- WordPress `6.0+`
-- PHP `7.4+`
+1. Скопируйте папку `theme/studiokiss` в `<wordpress>/wp-content/themes/studiokiss` (либо запакуйте в zip и загрузите через админку WordPress).
+2. Перейдите в **Внешний вид -> Темы** и активируйте **StudioKiss**.
 
-## Структура проекта
-
-```text
-theme/studiokiss/
-├── style.css                  # Заголовок и метаданные темы
-├── screenshot.png             # Превью темы в админке
-├── functions.php              # CPT, таксономия, AJAX-заявки, таблица БД, создание страниц
-├── header.php                 # Шапка сайта
-├── footer.php                 # Подвал сайта
-├── front-page.php             # Главная страница
-├── page-about.php             # О нас
-├── page-services.php          # Наши услуги (фильтр и пагинация)
-├── page-gallery.php           # Галерея работ
-├── page-studios.php           # Интерьерные студии
-├── page-order.php             # Заказать мероприятие
-├── page-contacts.php          # Контакты
-├── single.php                 # Шаблон записи
-├── index.php                  # Fallback-шаблон
-├── 404.php                    # Страница 404
-├── template-parts/
-│   └── order-form.php         # Форма заявки
-└── assets/
-    ├── css/main.css
-    ├── js/main.js
-    └── images/                # Изображения темы
-```
-
-## Установка и запуск
-
-1. Скопируйте папку `theme/studiokiss` в директорию тем WordPress:
-   ```text
-   <wordpress>/wp-content/themes/studiokiss
-   ```
-2. В админке WordPress перейдите в **Внешний вид → Темы** и активируйте **StudioKiss**.
-
-Если удобнее устанавливать через загрузку архива в админке, запакуйте папку `theme/studiokiss` в `.zip` (внутри архива должна быть корневая папка `studiokiss/`) и загрузите через **Внешний вид → Темы → Добавить новую → Загрузить тему**.
-
-## Что создаётся при активации
+## Что создаётся после активации
 
 - 7 страниц: Главная, О нас, Галерея работ, Заказать мероприятие, Наши услуги, Интерьерные студии, Контакты.
-- Пользовательские типы записей: `service` (Услуги), `studio` (Интерьерные студии), `gallery_item` (Галерея работ) и таксономия `service_category` (Категории услуг).
-- Таблица `{$wpdb->prefix}studiokiss_orders` для хранения заявок с формы.
-- Раздел в админке **«Заявки StudioKiss»** (`studiokiss-orders`) для просмотра последних 100 заявок.
+- 3 типа записей (CPT): `service` (услуги), `studio` (интерьерные залы), `gallery_item` (галерея).
+- Таксономия `service_category` для фильтрации услуг.
+- Таблица `{$wpdb->prefix}studiokiss_orders` для заявок с формы.
+- Раздел «Заявки StudioKiss» (`studiokiss-orders`) в админке, показывает последние 100 заявок.
+
+## Основные файлы (`theme/studiokiss/`)
+
+- `style.css` — заголовок и метаданные темы
+- `screenshot.png` — превью в админке
+- `functions.php` — регистрация CPT и таксономии, создание страниц и таблицы, AJAX-обработчик заявок
+- `header.php`, `footer.php`, `front-page.php`, `single.php`, `index.php`, `404.php`
+- `page-about.php`, `page-services.php`, `page-gallery.php`, `page-studios.php`, `page-order.php`, `page-contacts.php`
+- `template-parts/order-form.php` — форма заказа
+- `assets/` — стили (`css/main.css`), скрипты (`js/main.js`) и картинки (`images/`)
